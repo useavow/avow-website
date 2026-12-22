@@ -42,9 +42,9 @@ export function Features() {
               <span className={`grid size-11 place-items-center rounded-xl text-lg ${f.built ? 'bg-ink text-bg' : 'border border-line bg-soft text-ink'}`}>
                 <FontAwesomeIcon icon={icons[f.icon]} fixedWidth />
               </span>
-              <span className={`rounded-full px-2.5 py-0.5 text-[12.5px] font-semibold ${f.built ? 'bg-teal/15 text-teal' : 'border border-line bg-soft text-mute'}`}>
-                {f.built ? 'Working in the prototype' : 'In development'}
-              </span>
+              {!f.built && (
+                <span className="rounded-full border border-line bg-soft px-2.5 py-0.5 text-[12.5px] font-semibold text-mute">In development</span>
+              )}
             </div>
             <h3 className="mb-2 text-xl font-bold tracking-[-0.01em]">{f.title}</h3>
             <p className="m-0 text-[16.5px] text-mute">{f.body}</p>
