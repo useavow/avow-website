@@ -15,7 +15,7 @@ export function createPlayer(root: HTMLElement, opt: PlayerOptions = {}): Player
   const rm = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
   root.classList.add('avp');
-  root.innerHTML = `<div class="avp-box" role="img" aria-label="Example walkthrough of ${B}: a decision, a pull request that breaks it, the check that catches it, and the owner's weekly report"><div class="avp-st" aria-hidden="true">${S.map((s, i) => `<div class="avp-sc" data-i="${i}">${s.html}</div>`).join('')}<div class="av-cur"><svg width="22" height="22" viewBox="0 0 22 22"><path d="M3 2l14 8-6.2 1.6L8 18z" fill="#0e1116" stroke="#fff" stroke-width="1.5" stroke-linejoin="round"/></svg></div></div><span class="avp-tag">Example walkthrough</span></div>
+  root.innerHTML = `<div class="avp-box" role="img" aria-label="Example walkthrough of ${B}: a decision, a pull request that breaks it, the check that catches it, and the owner's weekly report"><div class="avp-st" aria-hidden="true">${S.map((s, i) => `<div class="avp-sc" data-i="${i}">${s.html}</div>`).join('')}<div class="av-cur"><svg width="22" height="22" viewBox="0 0 22 22"><path d="M3 2l14 8-6.2 1.6L8 18z" fill="#0e1116" stroke="#fff" stroke-width="1.5" stroke-linejoin="round"/></svg></div></div></div>
  <p class="avp-cap"><i></i><span></span></p>
  <div class="avp-ctl"><button type="button" class="pp" aria-label="Pause">❚❚</button><div class="avp-dots">${S.map((_, i) => `<button type="button" aria-label="Scene ${i + 1}"><span><i></i></span></button>`).join('')}</div><button type="button" class="cc" aria-pressed="true">Captions on</button></div>`;
 

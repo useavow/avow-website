@@ -7,7 +7,6 @@ export const nav = [
   { href: '#story', label: 'How it works' },
   { href: '#features', label: 'Product' },
   { href: '#security', label: 'Security' },
-  { href: '#status', label: 'Status' },
   { href: '#faq', label: 'FAQ' },
 ];
 
@@ -41,20 +40,6 @@ export const security = [
   { kind: 'Data egress', title: 'PII leaves only through tokenization', body: 'A change that sends raw customer fields to any outside service fails the check.' },
   { kind: 'Network boundary', title: 'Outbound calls go through the egress proxy', body: 'A new direct HTTP client in a payments service fails the check, wherever it was added.' },
   { kind: 'Dependencies', title: 'Only approved libraries touch card data', body: 'An agent that pulls in a new package for a card-handling module gets stopped and told why.' },
-];
-
-export const statusNow = [
-  'Decisions written in plain Markdown compile into checks.',
-  "Checks run on a pull request's changes and fail with the decision and the lines that break it.",
-  'Rules decide, so the same change always gets the same answer.',
-  'Ask why: search the ledger for the decision behind a piece of the system.',
-];
-export const statusNext = [
-  'Finding decisions in your docs, tickets and history, confirmed by their owners.',
-  'Comments and suggested fixes inside your code host.',
-  'Following data across files and services.',
-  'A small model that helps turn written decisions into rules. The rules still decide.',
-  'Weekly owner reports, and running in your own cloud.',
 ];
 
 export const tools = ['GitHub', 'GitLab', 'Bitbucket', 'Confluence', 'Notion', 'Google Docs', 'Jira', 'Linear', 'Slack', 'Microsoft Teams'];

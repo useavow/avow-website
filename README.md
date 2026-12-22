@@ -1,6 +1,6 @@
 # avow-website
 
-Marketing site for [useavow.com](https://useavow.com). React 19 + TypeScript, built with Vite. Static output, no server, no environment variables.
+Marketing site for [useavow.com](https://useavow.com). React 19 + TypeScript + Tailwind CSS 4, built with Vite. Icons from Font Awesome (free solid set). Static output, no server, no environment variables.
 
 ## Run it
 
@@ -13,8 +13,9 @@ npm run preview    # serve the built dist/
 
 ## Where things are
 
-- `src/content.ts`: the copy that repeats (nav, timeline, features, status, FAQ, contact email).
-- `src/components/`: one component per page section.
+- `src/content.ts`: the copy that repeats (nav, timeline, features, FAQ, contact email).
+- `src/components/`: one component per page section. `ui.tsx` holds the shared page width and side padding (`wrap`), section spacing, headings and buttons, so every section lines up the same.
+- `src/index.css`: Tailwind setup, fonts and the colour tokens (light and dark follow the visitor's system setting).
 - `src/player/`: the example walkthrough. `scenes.ts` is the scene markup and timing, `engine.ts` runs it outside React (one animation loop that only runs while the player is playing, on screen and in a visible tab; it stays still for visitors who turn off motion), `Player.tsx` mounts it.
 - `public/`: fonts (self-hosted, SIL Open Font License), icons, `og.png` link preview, `404.html`, `robots.txt`, `sitemap.xml`.
 - `vercel.json`: Vite build settings, long caching for hashed assets and fonts, security headers.
@@ -39,4 +40,4 @@ The site shows `hello@useavow.com`. It only receives mail once the domain has em
 
 ## Renaming
 
-The name is in `src/content.ts` (`BRAND`), the headings in `src/components/`, `index.html` meta tags, `public/404.html`, `public/site.webmanifest` and `public/og.png`.
+The name is in `src/content.ts` (`BRAND`), the headings in `src/components/`, `index.html` meta tags, `public/404.html`, `public/site.webmanifest`, `public/og.png` and the favicons.

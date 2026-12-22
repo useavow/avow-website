@@ -1,7 +1,8 @@
 import { Footer } from './components/Footer';
 import { Header } from './components/Header';
 import { Hero } from './components/Hero';
-import { Close, Compare, Faq, Features, Partner, Security, Status, Tools, Trio } from './components/Sections';
+import { Faq } from './components/Faq';
+import { Close, Compare, Features, Partner, Security, Tools, Trio } from './components/Sections';
 import { Story } from './components/Story';
 
 export default function App() {
@@ -14,7 +15,6 @@ export default function App() {
         <Trio />
         <Features />
         <Security />
-        <Status />
         <Tools />
         <Compare />
         <Partner />

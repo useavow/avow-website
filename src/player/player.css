@@ -10,7 +10,6 @@
 .avp-cap{display:flex;align-items:baseline;gap:14px;margin-top:16px;min-height:3.2em;font-size:17px;line-height:1.45;color:inherit;text-align:left}
 .avp-cap i{font-style:normal;font-size:13px;opacity:.65;flex:none;font-family:"JetBrains Mono",ui-monospace,monospace}
 .avp.nocap .avp-cap{display:none}
-.avp-tag{position:absolute;right:12px;top:10px;z-index:8;font-size:12px;font-weight:600;color:#5a626f;background:rgba(255,255,255,.92);border:1px solid #e2e5ea;border-radius:999px;padding:3px 10px;pointer-events:none}
 .av-side{left:0;top:0;width:190px;height:100%;background:var(--side);color:#c9ced6;padding:20px 12px;font-size:14px}
 .av-brand{display:flex;align-items:center;gap:8px;color:#fff;font-weight:700;font-size:20px;padding:0 8px 16px}
 .av-ws{font-size:12px;color:#8d95a1;padding:0 8px 14px;border-bottom:1px solid #262c35;margin-bottom:10px}
