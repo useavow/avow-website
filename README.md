@@ -18,6 +18,7 @@ npm run preview    # serve the built dist/
 - `src/index.css`: Tailwind setup, fonts and the colour tokens (light and dark follow the visitor's system setting).
 - `src/player/`: the example walkthrough. `scenes.ts` is the scene markup and timing, `engine.ts` runs it outside React (one animation loop that only runs while the player is playing, on screen and in a visible tab; it stays still for visitors who turn off motion), `Player.tsx` mounts it.
 - `public/`: fonts (self-hosted, SIL Open Font License), icons, `og.png` link preview, `404.html`, `robots.txt`, `sitemap.xml`.
+- Traffic: Vercel Web Analytics and Speed Insights (free Hobby tier, no cookies) via `@vercel/analytics` and `@vercel/speed-insights` in `src/App.tsx`. They only send data on the Vercel deployment.
 - `vercel.json`: Vite build settings, long caching for hashed assets and fonts, security headers.
 
 ## Deploy on Vercel
